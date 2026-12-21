@@ -1034,3 +1034,7 @@ footer.p-footer{padding:76px 0 0;text-align:left}
 @media(max-width:620px){.proj-grid .proj:last-child{grid-column:auto}}
 
 
+.p-brand img{height:50px;max-width:235px;width:auto;object-fit:contain}
+.p-footer .logo-box{background:var(--off);border-radius:20px;padding:22px 28px}
+.p-footer .logo-box img{height:118px;max-width:215px;width:auto;object-fit:contain}
+@media(max-width:620px){.p-brand img{height:44px;max-width:205px}.p-footer .logo-box img{height:104px}}
