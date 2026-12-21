@@ -821,3 +821,7 @@ body header .navbar{min-height:108px !important;height:auto !important;padding-t
 body header .logo{display:flex !important;align-items:center !important;height:88px !important;overflow:visible !important}
 body header .logo img{height:88px !important;width:auto !important;max-width:360px !important;object-fit:contain !important;object-position:left center !important;display:block !important}
 @media(max-width:768px){body header .navbar{min-height:88px !important}body header .logo{height:68px !important}body header .logo img{height:68px !important;max-width:270px !important}}
+body header .navbar{min-height:124px !important}
+body header .logo{height:104px !important}
+body header .logo img{height:100px !important}
+@media(max-width:768px){body header .navbar{min-height:96px !important}body header .logo{height:76px !important}body header .logo img{height:74px !important}}
