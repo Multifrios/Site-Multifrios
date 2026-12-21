@@ -1030,3 +1030,7 @@ footer.p-footer{padding:76px 0 0;text-align:left}
 .detail-body li::before{content:"";position:absolute;left:2px;top:16px;width:7px;height:7px;border-radius:50%;background:var(--orange)}
 @media(max-width:1080px){.p-burger{display:block}.p-cta{display:none}.p-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--off);flex-direction:column;gap:0;padding:14px 24px 24px;border-bottom:1px solid var(--line);box-shadow:0 26px 40px rgba(12,24,38,.14)}.p-links.open{display:flex}.p-links a{display:block;padding:15px 0;border-top:1px solid var(--line);font-size:.9rem}.p-menu-item-cta{display:block}.p-links .p-menu-cta{margin-top:16px;background:var(--navy);color:#fff;text-align:center;border-radius:999px;padding:16px;border-top:0}.detail-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.detail{grid-template-columns:1fr}.detail img{min-height:220px;height:220px}.p-brand img{height:50px;max-width:198px}}
+.proj-grid .proj:last-child{grid-column:span 2}
+@media(max-width:620px){.proj-grid .proj:last-child{grid-column:auto}}
+
+
