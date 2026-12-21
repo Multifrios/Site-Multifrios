@@ -765,3 +765,48 @@ header .logo img{height:42px !important;max-width:215px;object-fit:contain}
 @media(max-width:768px){header .logo img{height:38px !important;max-width:190px}}
 
 
+/* ===== VISUAL V2 COM FOTOS ===== */
+header .logo img{height:64px !important;max-width:320px;width:auto;object-fit:contain;display:block}
+.navbar{min-height:92px;padding-top:8px;padding-bottom:8px}
+.hero-foto{position:relative;overflow:hidden;padding:0;min-height:640px;display:flex;align-items:center;background:#07294e}
+.hero-foto .carousel-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s ease}
+.hero-foto .carousel-slide.active{opacity:1}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,32,61,.88) 0%,rgba(4,32,61,.72) 45%,rgba(4,32,61,.35) 100%)}
+.hero-content{position:relative;z-index:2;padding-top:96px;padding-bottom:96px;max-width:1180px;width:100%}
+.hero-foto h1{max-width:760px;text-shadow:0 3px 18px rgba(0,0,0,.45)}
+.hero-foto .hero-subtitle{max-width:700px}
+.stats-bar{background:linear-gradient(90deg,var(--laranja),#ff8a3d);color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:28px;padding-bottom:28px;text-align:center}
+.stat strong{display:block;font-size:1.45rem;font-weight:900}
+.stat span{font-size:.95rem;opacity:.95}
+.section-eyebrow{text-align:center;color:var(--laranja);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;margin:0 0 10px}
+.section-eyebrow.left{text-align:left}
+.section-eyebrow.light{color:#ffb38a}
+.card{padding:0;overflow:hidden}
+.card-photo{width:100%;height:200px;object-fit:cover;object-position:center 30%;display:block;transition:transform .35s}
+.card:hover .card-photo{transform:scale(1.05)}
+.card-body{padding:26px;display:flex;flex-direction:column;flex:1}
+.card-segment .card-photo{height:170px}
+.photo-note{text-align:center;color:#7a8a99;font-size:.88rem;margin-top:26px}
+.split{padding:80px 0}
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.split-photo img{width:100%;height:460px;object-fit:cover;object-position:center;border-radius:24px;box-shadow:0 24px 48px rgba(11,59,110,.25);display:block}
+.split-text h2{color:var(--azul);font-size:clamp(1.8rem,3.2vw,2.4rem);line-height:1.2;margin:0 0 16px;font-weight:900}
+.split-text p{line-height:1.7;color:#4a5a6a;font-size:1.05rem}
+.check-list{list-style:none;padding:0;margin:22px 0 30px;line-height:2.1;font-weight:600;color:#22303e}
+.check-list i{color:var(--verde);margin-right:10px}
+.section-dark{background:linear-gradient(135deg,#07294e,var(--azul));color:#fff}
+.section-title.light{color:#fff}
+.cta-foto{position:relative;background-image:linear-gradient(rgba(4,32,61,.82),rgba(4,32,61,.82)),url('projeto-21.jpg');background-size:cover;background-position:center 30%}
+.page-hero-foto{position:relative;background-size:cover;background-position:center 30%;padding:0;overflow:hidden}
+.page-hero-foto .hero-content{padding-top:84px;padding-bottom:84px}
+.page-hero-foto p{color:#eaf2fa}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.gallery-item{margin:0;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 12px 28px rgba(11,59,110,.16)}
+.gallery-item img{width:100%;height:250px;object-fit:cover;object-position:center 30%;display:block;transition:transform .35s}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(4,32,61,.88));color:#fff;font-weight:700;padding:34px 18px 14px}
+footer .footer-logo{background:#fff;border-radius:16px;padding:14px 18px;max-width:300px}
+@media(max-width:900px){.split-grid{grid-template-columns:1fr}.split-photo img{height:340px}.stats-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){header .logo img{height:52px !important;max-width:250px}.navbar{min-height:76px}.nav-links{top:76px}.hero-foto{min-height:560px}.hero-content{padding-top:64px;padding-bottom:64px}.hero-overlay{background:linear-gradient(180deg,rgba(4,32,61,.82),rgba(4,32,61,.68))}}
+@media(max-width:520px){.stats-grid{grid-template-columns:1fr 1fr;gap:14px}.stat strong{font-size:1.15rem}header .logo img{height:46px !important;max-width:215px}}
