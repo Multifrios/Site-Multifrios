@@ -810,3 +810,10 @@ footer .footer-logo{background:#fff;border-radius:16px;padding:14px 18px;max-wid
 @media(max-width:900px){.split-grid{grid-template-columns:1fr}.split-photo img{height:340px}.stats-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:768px){header .logo img{height:52px !important;max-width:250px}.navbar{min-height:76px}.nav-links{top:76px}.hero-foto{min-height:560px}.hero-content{padding-top:64px;padding-bottom:64px}.hero-overlay{background:linear-gradient(180deg,rgba(4,32,61,.82),rgba(4,32,61,.68))}}
 @media(max-width:520px){.stats-grid{grid-template-columns:1fr 1fr;gap:14px}.stat strong{font-size:1.15rem}header .logo img{height:46px !important;max-width:215px}}
+header,header.scrolled{background:#fff !important;overflow:visible}
+header .nav-links a{color:var(--azul) !important}
+header .nav-links a.active,header .nav-links a:hover{color:var(--laranja) !important}
+header .header-social a{color:var(--azul) !important}
+.navbar{min-height:100px !important}
+header .logo img{height:72px !important;max-width:340px}
+@media(max-width:768px){.navbar{min-height:84px !important}header .logo img{height:58px !important;max-width:260px}.nav-links{top:84px}}
