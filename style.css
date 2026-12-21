@@ -817,3 +817,7 @@ header .header-social a{color:var(--azul) !important}
 .navbar{min-height:100px !important}
 header .logo img{height:72px !important;max-width:340px}
 @media(max-width:768px){.navbar{min-height:84px !important}header .logo img{height:58px !important;max-width:260px}.nav-links{top:84px}}
+body header .navbar{min-height:108px !important;height:auto !important;padding-top:10px !important;padding-bottom:10px !important;align-items:center !important}
+body header .logo{display:flex !important;align-items:center !important;height:88px !important;overflow:visible !important}
+body header .logo img{height:88px !important;width:auto !important;max-width:360px !important;object-fit:contain !important;object-position:left center !important;display:block !important}
+@media(max-width:768px){body header .navbar{min-height:88px !important}body header .logo{height:68px !important}body header .logo img{height:68px !important;max-width:270px !important}}
